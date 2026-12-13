@@ -11,6 +11,8 @@ const { WebSocketServer } = require('ws');
 const { createPersistence } = require('./lib/persistence');
 const W = require('./lib/wire');
 
+const GitHub = require('./lib/github');
+
 const SERVER_VERSION = '1.0.0', PROTOCOL = 1;
 const VENDOR = path.join(__dirname, 'vendor');
 
